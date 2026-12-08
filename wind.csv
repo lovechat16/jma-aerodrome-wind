@@ -1,82 +1,129 @@
 ICAO,開始 JST,終了 JST,予報風 MAG,補足,発表 JST,出典,優先度,原図・原文,更新 JST
-RJFO,46363.875,46363.916666666664,190° / 4 kt,,46363.83819444444,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFO.png,46363.921199571756
-RJFO,46363.916666666664,46363.958333333336,170° / 4 kt,,46363.83819444444,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFO.png,46363.921199571756
-RJFO,46363.958333333336,46364,160° / 4 kt,,46363.83819444444,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFO.png,46363.921199571756
-RJFO,46364,46364.041666666664,160° / 4 kt,,46363.83819444444,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFO.png,46363.921199571756
-RJFO,46364.041666666664,46364.083333333336,160° / 4 kt,,46363.83819444444,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFO.png,46363.921199571756
-RJFO,46364.083333333336,46364.125,160° / 4 kt,,46363.83819444444,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFO.png,46363.921199571756
-RJFO,46364.125,46364.166666666664,160° / 4 kt,,46363.83819444444,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFO.png,46363.921199571756
-RJFO,46364.166666666664,46364.208333333336,160° / 4 kt,,46363.83819444444,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFO.png,46363.921199571756
-RJFO,46364.208333333336,46364.25,140° / 4 kt,,46363.83819444444,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFO.png,46363.921199571756
-RJFO,46364.25,46364.291666666664,140° / 4 kt,,46363.83819444444,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFO.png,46363.921199571756
-RJFO,46364.291666666664,46364.333333333336,140° / 4 kt,,46363.83819444444,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFO.png,46363.921199571756
-RJFO,46364.333333333336,46364.375,160° / 4 kt,,46363.83819444444,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFO.png,46363.921199571756
-RJFS,46363.875,46363.916666666664,210° / 14 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFS.png,46363.921199571756
-RJFS,46363.916666666664,46363.958333333336,210° / 14 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFS.png,46363.921199571756
-RJFS,46363.958333333336,46364,210° / 12 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFS.png,46363.921199571756
-RJFS,46364,46364.041666666664,220° / 10 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFS.png,46363.921199571756
-RJFS,46364.041666666664,46364.083333333336,230° / 8 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFS.png,46363.921199571756
-RJFS,46364.083333333336,46364.125,230° / 6 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFS.png,46363.921199571756
-RJFS,46364.125,46364.166666666664,240° / 6 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFS.png,46363.921199571756
-RJFS,46364.166666666664,46364.208333333336,230° / 6 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFS.png,46363.921199571756
-RJFS,46364.208333333336,46364.25,230° / 6 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFS.png,46363.921199571756
-RJFS,46364.25,46364.291666666664,230° / 6 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFS.png,46363.921199571756
-RJFS,46364.291666666664,46364.333333333336,230° / 6 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFS.png,46363.921199571756
-RJFS,46364.333333333336,46364.375,220° / 6 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFS.png,46363.921199571756
-RJFT,46363.875,46363.916666666664,240° / 14 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFT.png,46363.921199571756
-RJFT,46363.916666666664,46363.958333333336,240° / 12 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFT.png,46363.921199571756
-RJFT,46363.958333333336,46364,240° / 12 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFT.png,46363.921199571756
-RJFT,46364,46364.041666666664,240° / 12 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFT.png,46363.921199571756
-RJFT,46364.041666666664,46364.083333333336,240° / 12 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFT.png,46363.921199571756
-RJFT,46364.083333333336,46364.125,240° / 12 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFT.png,46363.921199571756
-RJFT,46364.125,46364.166666666664,240° / 12 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFT.png,46363.921199571756
-RJFT,46364.166666666664,46364.208333333336,240° / 10 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFT.png,46363.921199571756
-RJFT,46364.208333333336,46364.25,230° / 8 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFT.png,46363.921199571756
-RJFT,46364.25,46364.291666666664,240° / 8 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFT.png,46363.921199571756
-RJFT,46364.291666666664,46364.333333333336,240° / 6 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFT.png,46363.921199571756
-RJFT,46364.333333333336,46364.375,240° / 6 kt,,46363.8375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFT.png,46363.921199571756
-RJFG,46363.875,46363.916666666664,250° / 12 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46363.921199571756
-RJFG,46363.916666666664,46363.958333333336,260° / 10 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46363.921199571756
-RJFG,46363.958333333336,46364,260° / 10 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46363.921199571756
-RJFG,46364,46364.041666666664,270° / 10 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46363.921199571756
-RJFG,46364.041666666664,46364.083333333336,280° / 14 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46363.921199571756
-RJFG,46364.083333333336,46364.125,280° / 16 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46363.921199571756
-RJFG,46364.125,46364.166666666664,290° / 18 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46363.921199571756
-RJFG,46364.166666666664,46364.208333333336,290° / 18 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46363.921199571756
-RJFG,46364.208333333336,46364.25,300° / 18 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46363.921199571756
-RJFG,46364.25,46364.291666666664,300° / 18 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46363.921199571756
-RJFG,46364.291666666664,46364.333333333336,300° / 16 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46363.921199571756
-RJFG,46364.333333333336,46364.375,300° / 16 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46363.921199571756
-RJFC,46363.875,46363.916666666664,190° / 4 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46363.921199571756
-RJFC,46363.916666666664,46363.958333333336,180° / 4 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46363.921199571756
-RJFC,46364,46364.041666666664,170° / 4 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46363.921199571756
-RJFC,46364.041666666664,46364.083333333336,180° / 4 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46363.921199571756
-RJFC,46364.083333333336,46364.125,190° / 4 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46363.921199571756
-RJFC,46364.125,46364.166666666664,230° / 6 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46363.921199571756
-RJFC,46364.166666666664,46364.208333333336,280° / 10 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46363.921199571756
-RJFC,46364.208333333336,46364.25,300° / 12 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46363.921199571756
-RJFC,46364.25,46364.291666666664,320° / 12 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46363.921199571756
-RJFC,46364.291666666664,46364.333333333336,320° / 12 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46363.921199571756
-RJFC,46364.333333333336,46364.375,320° / 12 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46363.921199571756
-RJFE,46363.875,46363.916666666664,240° / 12 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46363.921199571756
-RJFE,46363.916666666664,46363.958333333336,240° / 10 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46363.921199571756
-RJFE,46363.958333333336,46364,260° / 10 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46363.921199571756
-RJFE,46364,46364.041666666664,270° / 6 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46363.921199571756
-RJFE,46364.041666666664,46364.083333333336,290° / 6 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46363.921199571756
-RJFE,46364.083333333336,46364.125,300° / 4 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46363.921199571756
-RJFE,46364.125,46364.166666666664,320° / 4 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46363.921199571756
-RJFE,46364.166666666664,46364.208333333336,330° / 4 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46363.921199571756
-RJFE,46364.208333333336,46364.25,330° / 4 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46363.921199571756
-RJFE,46364.291666666664,46364.333333333336,330° / 4 kt,,46363.836805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46363.921199571756
-RJOM,46363.875,46363.916666666664,360° / 10 kt,,46363.90277777778,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOM.png,46363.921199571756
-RJOM,46363.916666666664,46363.958333333336,360° / 10 kt,,46363.90277777778,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOM.png,46363.921199571756
-RJOM,46363.958333333336,46364,350° / 8 kt,,46363.90277777778,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOM.png,46363.921199571756
-RJOM,46364,46364.041666666664,240° / 10 kt,,46363.90277777778,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOM.png,46363.921199571756
-RJOM,46364.041666666664,46364.083333333336,240° / 10 kt,,46363.90277777778,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOM.png,46363.921199571756
-RJOM,46364.083333333336,46364.125,260° / 12 kt,,46363.90277777778,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOM.png,46363.921199571756
-RJOM,46364.125,46364.166666666664,270° / 12 kt,,46363.90277777778,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOM.png,46363.921199571756
-RJOM,46364.166666666664,46364.208333333336,260° / 12 kt,,46363.90277777778,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOM.png,46363.921199571756
-RJOM,46364.208333333336,46364.25,260° / 12 kt,,46363.90277777778,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOM.png,46363.921199571756
-RJOM,46364.25,46364.291666666664,260° / 12 kt,,46363.90277777778,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOM.png,46363.921199571756
-RJOM,46364.291666666664,46364.333333333336,250° / 12 kt,,46363.90277777778,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOM.png,46363.921199571756
-RJOM,46364.333333333336,46364.375,250° / 10 kt,,46363.90277777778,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOM.png,46363.921199571756
+RJFK,46364.375,46364.416666666664,310° / 6 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFK.png,46364.49744989583
+RJFK,46364.416666666664,46364.458333333336,280° / 8 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFK.png,46364.49744989583
+RJFK,46364.458333333336,46364.5,280° / 8 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFK.png,46364.49744989583
+RJFK,46364.5,46364.541666666664,280° / 8 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFK.png,46364.49744989583
+RJFK,46364.541666666664,46364.583333333336,280° / 8 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFK.png,46364.49744989583
+RJFK,46364.583333333336,46364.625,280° / 8 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFK.png,46364.49744989583
+RJFK,46364.625,46364.666666666664,270° / 6 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFK.png,46364.49744989583
+RJFK,46364.666666666664,46364.708333333336,270° / 5 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFK.png,46364.49744989583
+RJFK,46364.708333333336,46364.75,280° / 6 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFK.png,46364.49744989583
+RJFK,46364.75,46364.791666666664,290° / 6 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFK.png,46364.49744989583
+RJFK,46364.791666666664,46364.833333333336,290° / 6 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFK.png,46364.49744989583
+RJFK,46364.833333333336,46364.875,310° / 8 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFK.png,46364.49744989583
+RJFU,46364.375,46364.416666666664,330° / 7 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFU.png,46364.49744989583
+RJFU,46364.416666666664,46364.458333333336,300° / 7 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFU.png,46364.49744989583
+RJFU,46364.458333333336,46364.5,290° / 8 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFU.png,46364.49744989583
+RJFU,46364.5,46364.541666666664,290° / 8 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFU.png,46364.49744989583
+RJFU,46364.541666666664,46364.583333333336,300° / 10 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFU.png,46364.49744989583
+RJFU,46364.583333333336,46364.625,300° / 10 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFU.png,46364.49744989583
+RJFU,46364.625,46364.666666666664,300° / 10 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFU.png,46364.49744989583
+RJFU,46364.666666666664,46364.708333333336,310° / 8 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFU.png,46364.49744989583
+RJFU,46364.708333333336,46364.75,310° / 10 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFU.png,46364.49744989583
+RJFU,46364.75,46364.791666666664,310° / 10 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFU.png,46364.49744989583
+RJFU,46364.791666666664,46364.833333333336,320° / 10 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFU.png,46364.49744989583
+RJFU,46364.833333333336,46364.875,320° / 10 kt,,46364.34166666667,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFU.png,46364.49744989583
+RJFG,46364.375,46364.416666666664,300° / 16 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46364.49744989583
+RJFG,46364.416666666664,46364.458333333336,300° / 14 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46364.49744989583
+RJFG,46364.458333333336,46364.5,300° / 14 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46364.49744989583
+RJFG,46364.5,46364.541666666664,300° / 14 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46364.49744989583
+RJFG,46364.541666666664,46364.583333333336,300° / 14 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46364.49744989583
+RJFG,46364.583333333336,46364.625,300° / 14 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46364.49744989583
+RJFG,46364.625,46364.666666666664,310° / 14 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46364.49744989583
+RJFG,46364.666666666664,46364.708333333336,310° / 14 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46364.49744989583
+RJFG,46364.708333333336,46364.75,310° / 14 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46364.49744989583
+RJFG,46364.75,46364.791666666664,310° / 14 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46364.49744989583
+RJFG,46364.791666666664,46364.833333333336,310° / 14 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46364.49744989583
+RJFG,46364.833333333336,46364.875,300° / 12 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFG.png,46364.49744989583
+RJFC,46364.375,46364.416666666664,320° / 10 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46364.49744989583
+RJFC,46364.416666666664,46364.458333333336,320° / 8 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46364.49744989583
+RJFC,46364.458333333336,46364.5,320° / 8 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46364.49744989583
+RJFC,46364.5,46364.541666666664,320° / 10 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46364.49744989583
+RJFC,46364.541666666664,46364.583333333336,320° / 12 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46364.49744989583
+RJFC,46364.583333333336,46364.625,320° / 12 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46364.49744989583
+RJFC,46364.625,46364.666666666664,320° / 10 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46364.49744989583
+RJFC,46364.666666666664,46364.708333333336,320° / 10 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46364.49744989583
+RJFC,46364.708333333336,46364.75,320° / 8 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46364.49744989583
+RJFC,46364.75,46364.791666666664,310° / 10 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46364.49744989583
+RJFC,46364.791666666664,46364.833333333336,310° / 10 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46364.49744989583
+RJFC,46364.833333333336,46364.875,310° / 8 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFC.png,46364.49744989583
+RJFE,46364.375,46364.416666666664,320° / 4 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46364.49744989583
+RJFE,46364.416666666664,46364.458333333336,320° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46364.49744989583
+RJFE,46364.458333333336,46364.5,320° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46364.49744989583
+RJFE,46364.5,46364.541666666664,330° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46364.49744989583
+RJFE,46364.541666666664,46364.583333333336,330° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46364.49744989583
+RJFE,46364.583333333336,46364.625,330° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46364.49744989583
+RJFE,46364.625,46364.666666666664,330° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46364.49744989583
+RJFE,46364.666666666664,46364.708333333336,330° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46364.49744989583
+RJFE,46364.708333333336,46364.75,330° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46364.49744989583
+RJFE,46364.75,46364.791666666664,340° / 8 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46364.49744989583
+RJFE,46364.791666666664,46364.833333333336,340° / 8 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46364.49744989583
+RJFE,46364.833333333336,46364.875,350° / 8 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJFE.png,46364.49744989583
+RJOK,46364.375,46364.416666666664,310° / 8 kt,,46364.3375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOK.png,46364.49744989583
+RJOK,46364.416666666664,46364.458333333336,260° / 8 kt,,46364.3375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOK.png,46364.49744989583
+RJOK,46364.458333333336,46364.5,250° / 8 kt,,46364.3375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOK.png,46364.49744989583
+RJOK,46364.5,46364.541666666664,240° / 8 kt,,46364.3375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOK.png,46364.49744989583
+RJOK,46364.541666666664,46364.583333333336,240° / 10 kt,,46364.3375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOK.png,46364.49744989583
+RJOK,46364.583333333336,46364.625,240° / 8 kt,,46364.3375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOK.png,46364.49744989583
+RJOK,46364.625,46364.666666666664,240° / 6 kt,,46364.3375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOK.png,46364.49744989583
+RJOK,46364.666666666664,46364.708333333336,250° / 6 kt,,46364.3375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOK.png,46364.49744989583
+RJOK,46364.708333333336,46364.75,260° / 8 kt,,46364.3375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOK.png,46364.49744989583
+RJOK,46364.75,46364.791666666664,290° / 8 kt,,46364.3375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOK.png,46364.49744989583
+RJOK,46364.791666666664,46364.833333333336,300° / 8 kt,,46364.3375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOK.png,46364.49744989583
+RJOK,46364.833333333336,46364.875,310° / 6 kt,,46364.3375,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOK.png,46364.49744989583
+RJOA,46364.375,46364.416666666664,290° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOA.png,46364.49744989583
+RJOA,46364.416666666664,46364.458333333336,280° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOA.png,46364.49744989583
+RJOA,46364.458333333336,46364.5,260° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOA.png,46364.49744989583
+RJOA,46364.5,46364.541666666664,250° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOA.png,46364.49744989583
+RJOA,46364.541666666664,46364.583333333336,240° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOA.png,46364.49744989583
+RJOA,46364.583333333336,46364.625,240° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOA.png,46364.49744989583
+RJOA,46364.625,46364.666666666664,240° / 8 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOA.png,46364.49744989583
+RJOA,46364.666666666664,46364.708333333336,250° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOA.png,46364.49744989583
+RJOA,46364.708333333336,46364.75,260° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOA.png,46364.49744989583
+RJOA,46364.75,46364.791666666664,270° / 4 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOA.png,46364.49744989583
+RJOA,46364.791666666664,46364.833333333336,280° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOA.png,46364.49744989583
+RJOA,46364.833333333336,46364.875,290° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOA.png,46364.49744989583
+RJOT,46364.375,46364.416666666664,280° / 10 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOT.png,46364.49744989583
+RJOT,46364.416666666664,46364.458333333336,290° / 10 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOT.png,46364.49744989583
+RJOT,46364.458333333336,46364.5,300° / 10 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOT.png,46364.49744989583
+RJOT,46364.5,46364.541666666664,310° / 8 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOT.png,46364.49744989583
+RJOT,46364.541666666664,46364.583333333336,320° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOT.png,46364.49744989583
+RJOT,46364.583333333336,46364.625,330° / 4 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOT.png,46364.49744989583
+RJOT,46364.625,46364.666666666664,320° / 4 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOT.png,46364.49744989583
+RJOT,46364.666666666664,46364.708333333336,290° / 4 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOT.png,46364.49744989583
+RJOT,46364.708333333336,46364.75,260° / 4 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOT.png,46364.49744989583
+RJOT,46364.75,46364.791666666664,250° / 6 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOT.png,46364.49744989583
+RJOT,46364.791666666664,46364.833333333336,260° / 8 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOT.png,46364.49744989583
+RJOT,46364.833333333336,46364.875,270° / 12 kt,,46364.336805555555,JMA Part 1,1,https://www.data.jma.go.jp/airinfo/data/pict/taf/QMCD98_RJOT.png,46364.49744989583
+RJFK,46364.375,46365.625,280° / 8 kt,,46364.34166666667,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFK&format=raw,46364.49744989583
+RJFM,46364.375,46365.375,280° / 12 kt,,46364.34166666667,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFM&format=raw,46364.49744989583
+RJFM,46365.375,46365.5,BECMG 280° / 12 kt → 040° / 8 kt,,46364.34166666667,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFM&format=raw,46364.49744989583
+RJFM,46365.5,46365.625,040° / 8 kt,,46364.34166666667,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFM&format=raw,46364.49744989583
+RJFO,46364.375,46365.25,330° / 5 kt,,46364.336805555555,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFO&format=raw,46364.49744989583
+RJFO,46365.25,46365.375,BECMG 330° / 5 kt → 030° / 12 kt,,46364.336805555555,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFO&format=raw,46364.49744989583
+RJFO,46365.375,46365.625,030° / 12 kt,,46364.336805555555,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFO&format=raw,46364.49744989583
+RJFS,46364.375,46365.125,260° / 8 kt,,46364.34166666667,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFS&format=raw,46364.49744989583
+RJFS,46365.125,46365.25,BECMG 260° / 8 kt → 040° / 10 kt,,46364.34166666667,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFS&format=raw,46364.49744989583
+RJFS,46365.25,46365.625,040° / 10 kt,,46364.34166666667,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFS&format=raw,46364.49744989583
+RJFT,46364.375,46364.875,240° / 6 kt,,46364.34166666667,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFT&format=raw,46364.49744989583
+RJFT,46364.875,46365,BECMG 240° / 6 kt → 040° / 4 kt,,46364.34166666667,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFT&format=raw,46364.49744989583
+RJFT,46365,46365.5,040° / 4 kt,,46364.34166666667,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFT&format=raw,46364.49744989583
+RJFT,46365.5,46365.625,BECMG 040° / 4 kt → 300° / 5 kt,,46364.34166666667,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFT&format=raw,46364.49744989583
+RJFU,46364.375,46365.125,300° / 10 kt,,46364.34166666667,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFU&format=raw,46364.49744989583
+RJFU,46365.125,46365.25,BECMG 300° / 10 kt → 010° / 10 kt,,46364.34166666667,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFU&format=raw,46364.49744989583
+RJFU,46365.25,46365.625,010° / 10 kt,,46364.34166666667,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJFU&format=raw,46364.49744989583
+RJOA,46364.375,46365,240° / 6 kt,,46364.336805555555,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJOA&format=raw,46364.49744989583
+RJOA,46365,46365.125,BECMG 240° / 6 kt → 040° / 8 kt,,46364.336805555555,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJOA&format=raw,46364.49744989583
+RJOA,46365.125,46365.625,040° / 8 kt,,46364.336805555555,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJOA&format=raw,46364.49744989583
+RJOB,46364.375,46365.625,040° / 4 kt,,46364.336805555555,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJOB&format=raw,46364.49744989583
+RJOK,46364.375,46365.125,260° / 8 kt,,46364.3375,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJOK&format=raw,46364.49744989583
+RJOK,46365.125,46365.25,BECMG 260° / 8 kt → 360° / 12 kt,,46364.3375,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJOK&format=raw,46364.49744989583
+RJOK,46365.25,46365.625,360° / 12 kt,,46364.3375,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJOK&format=raw,46364.49744989583
+RJOM,46364.375,46365.125,250° / 10 kt,,46364.3375,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJOM&format=raw,46364.49744989583
+RJOM,46365.125,46365.25,BECMG 250° / 10 kt → 070° / 8 kt,,46364.3375,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJOM&format=raw,46364.49744989583
+RJOM,46365.25,46365.375,070° / 8 kt,,46364.3375,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJOM&format=raw,46364.49744989583
+RJOM,46365.375,46365.5,BECMG 070° / 8 kt → 030° / 12 kt,,46364.3375,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJOM&format=raw,46364.49744989583
+RJOM,46365.5,46365.625,030° / 12 kt,,46364.3375,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJOM&format=raw,46364.49744989583
+RJOT,46364.375,46365,280° / 10 kt,,46364.336805555555,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJOT&format=raw,46364.49744989583
+RJOT,46365,46365.125,BECMG 280° / 10 kt → 060° / 6 kt,,46364.336805555555,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJOT&format=raw,46364.49744989583
+RJOT,46365.125,46365.625,060° / 6 kt,,46364.336805555555,TAF,2,https://aviationweather.gov/api/data/taf?ids=RJOT&format=raw,46364.49744989583
