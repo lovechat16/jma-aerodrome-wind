@@ -1,14 +1,11 @@
 {
-  "generated": "2026-12-16T03:40:24.222Z",
-  "jma": 94,
+  "generated": "2026-12-16T14:50:21.363Z",
+  "jma": 132,
   "taf": 0,
   "errors": {
-    "taf": "HTTP 403",
-    "RJFM": "最新Part 1の発表日時を確認できません",
-    "RJFS": "最新Part 1の発表日時を確認できません",
+    "RJFS": "予報図の表を特定できません。",
     "RJOM": "最新Part 1の発表日時を確認できません",
     "RJOK": "最新Part 1の発表日時を確認できません",
-    "RJOT": "最新Part 1の発表日時を確認できません",
-    "RJOB": "最新Part 1の発表日時を確認できません"
+    "taf": "The operation was aborted due to timeout"
   }
 }
