@@ -1,9 +1,10 @@
 {
-  "generated": "2026-12-31T21:00:31.290Z",
-  "jma": 141,
-  "taf": 0,
+  "generated": "2027-01-01T01:52:38.203Z",
+  "jma": 125,
+  "taf": 43,
   "errors": {
     "RJFS": "最新Part 1の発表日時を確認できません",
-    "taf": "The operation was aborted due to timeout"
+    "RJOA": "最新Part 1の発表日時を確認できません",
+    "RJOT": "最新Part 1の発表日時を確認できません"
   }
 }
