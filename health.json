@@ -1,7 +1,7 @@
 {
-  "generated": "2027-01-01T22:52:18.607Z",
+  "generated": "2027-01-02T03:22:12.178Z",
   "jma": 36,
-  "taf": 0,
+  "taf": 22,
   "errors": {
     "RJFM": "最新Part 1の発表日時を確認できません",
     "RJFK": "最新Part 1の発表日時を確認できません",
@@ -11,9 +11,8 @@
     "RJFT": "最新Part 1の発表日時を確認できません",
     "RJOM": "最新Part 1の発表日時を確認できません",
     "RJOK": "最新Part 1の発表日時を確認できません",
-    "RJOA": "最新Part 1の発表日時を確認できません",
+    "RJOA": "予報図の表を特定できません。",
     "RJOT": "最新Part 1の発表日時を確認できません",
-    "RJOB": "最新Part 1の発表日時を確認できません",
-    "taf": "The operation was aborted due to timeout"
+    "RJOB": "最新Part 1の発表日時を確認できません"
   }
 }
